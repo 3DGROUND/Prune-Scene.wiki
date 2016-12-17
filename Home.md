@@ -1,1 +1,1 @@
-Welcome to the Prune-Scene wiki!
+Help: https://3dground.github.io/Prune-Scene/help/index.html
